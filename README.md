@@ -10,7 +10,7 @@
 
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Mirabbos995" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Mirabbos995" alt="Visitors count" />
 </p>
 
 
