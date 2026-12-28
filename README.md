@@ -8,8 +8,9 @@
 
 
 
+
 <p align="center">
-  Visitor count<br>
-  <img src="https://komarev.com/ghpvc/?username=Mirabbos995&label=PROFILE+VIEWS&color=coral&style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=Mirabbos995" alt="Profile Views" />
 </p>
+
 
